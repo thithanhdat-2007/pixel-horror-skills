@@ -5,7 +5,7 @@ Ba skill để Antigravity tự chọn theo yêu cầu trong chat. Phong cách l
 Chạy tại thư mục gốc dự án trên máy đã cài Node.js.
 
 ```bash
-npx skills add https://github.com/thithanhdat-2007/pixel-horror-skills --all --agent antigravity --copy -y
+npx skills add https://github.com/thithanhdat-2007/pixel-horror-skills --skill pixel-animation --skill unity-2d-horror-effects --skill horror-game-audio --agent antigravity --copy -y
 ```
 
 Mở chat mới rồi giao việc bằng lời bình thường, ví dụ:
